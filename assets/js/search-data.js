@@ -140,13 +140,6 @@ ninja.data = [{
           window.open("", "_blank");
         },
       },{
-        id: 'social-douban',
-        title: 'Douban',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.douban.com/people/a1538618464/?_i=2956427YIqFMIy", "_blank");
-        },
-      },{
       id: 'light-theme',
       title: 'Change theme to light',
       description: 'Change the theme of the site to Light',
